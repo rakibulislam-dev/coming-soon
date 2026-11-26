@@ -186,10 +186,10 @@ const ROUTE = [
   {
     kicker: "SUMMIT",
     dates: "PRESENT",
-    role: "Team Lead — WordPress Development Squad",
-    org: "SOFTVENCE AGENCY · 8 DEVELOPERS",
+    role: "Engineering Team Leader — WordPress Development Squad",
+    org: "SOFTVENCE AGENCY · 12 DEVELOPERS",
     points: [
-      "Lead an 8-person team: daily sprint planning, mentoring, clearing technical blockers.",
+      "Lead a 12-person team: daily sprint planning, mentoring, clearing technical blockers.",
       "Own client communication across time zones — daily video calls, live meetings, written updates.",
       "Maintain a 90%+ on-time delivery rate, flagging timeline changes early on complex work.",
       "Still writes PHP on Fridays. Some habits are load-bearing.",
@@ -454,7 +454,7 @@ const BLOG_POSTS = [
     displayDate: "MAY 2026",
     readMinutes: 5,
     excerpt:
-      "Leading an eight-developer squad means most code I ship is reviewed, not written. This is the checklist that keeps sites standing — and the three failures I see every single week.",
+      "Leading a twelve-developer squad means most code I ship is reviewed, not written. This is the checklist that keeps sites standing — and the three failures I see every single week.",
     body: [
       { p: "When a build lands in my review queue, I'm not looking for perfect code. I'm looking for the places it will fail at 2am on a launch night. After a few hundred reviews, the same patterns surface again and again." },
       { h2: "The three weekly failures" },
@@ -466,7 +466,7 @@ const BLOG_POSTS = [
       { h2: "What actually earns a pass" },
       { p: "The builds that sail through share a trait: the next developer could inherit them cold. Constants declared in one place. Data flows documented in the PR description. WP-CLI commands for anything the client will do more than twice." },
       { quote: "A handover should read like a map, not a mystery." },
-      { p: "None of this is talent. It's a checklist applied without mercy — which is fortunate, because talent doesn't scale to eight developers. Checklists do." },
+      { p: "None of this is talent. It's a checklist applied without mercy — which is fortunate, because talent doesn't scale to twelve developers. Checklists do." },
     ],
   },
   {

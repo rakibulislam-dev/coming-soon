@@ -89,7 +89,7 @@
         io.unobserve(entry.target);
 
         const el = entry.target;
-        const end = parseInt(el.getAttribute("data-count"), 10) || 0;
+        const end = parseFloat(el.getAttribute("data-count")) || 0;
         const suffix = el.getAttribute("data-suffix") || "";
         const DURATION = 1300;
         const start = performance.now();
@@ -97,7 +97,7 @@
         (function tick(now) {
           const p = clamp01((now - start) / DURATION);
           const eased = 1 - Math.pow(1 - p, 3); // ease-out cubic
-          el.textContent = Math.round(end * eased) + suffix;
+          el.textContent = (Number.isInteger(end) ? Math.round(end * eased) : (end * eased).toFixed(1)) + suffix;
           if (p < 1) requestAnimationFrame(tick);
         })(start);
       });
